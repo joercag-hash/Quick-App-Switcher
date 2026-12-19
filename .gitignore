@@ -1,0 +1,12 @@
+# runtime log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
