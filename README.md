@@ -14,10 +14,6 @@ A tiny dot in the top-left corner shows the status:
 | Green | Ready, the hotkey is working  |
 | Red   | Broken, the hotkey won't work |
 
-If it breaks, a full-screen warning explains why. **Click here to fix** copies the
-problem to your clipboard, opens the Claude app so you can paste it in, and restarts
-the keyboard listener.
-
 The small red triangle in the bottom-right corner of the white screen cancels the
 current run. The hotkey keeps working afterwards.
 
